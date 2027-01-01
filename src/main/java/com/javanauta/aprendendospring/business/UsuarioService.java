@@ -1,17 +1,15 @@
 package com.javanauta.aprendendospring.business;
 
-import com.javanauta.aprendendospring.infrastructure.entity.Usuario;
 import com.javanauta.aprendendospring.infrastructure.exceptions.ConflictException;
 import com.javanauta.aprendendospring.infrastructure.repository.UsuarioRepository;
+import com.javanauta.aprendendospring.infrastructure.entity.Usuario;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
 public class UsuarioService {
-
 
     private final UsuarioRepository usuarioRepository;
     private final PasswordEncoder passwordEncoder;
